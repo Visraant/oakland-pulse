@@ -4,6 +4,12 @@
  "report_kind": "cash_management",
  "reports": [
   {
+   "label": "cash-mgmt-report-fy-2026-2027-first-quarter-ended-september-30-2026_.pdf",
+   "url": "https://www.oaklandca.gov/files/assets/city/v/1/finance/documents/financial-reporting/cash-management-reports/cash-mgmt-report-fy-2026-2027-first-quarter-ended-september-30-2026_.pdf",
+   "figures": {},
+   "parsed_lines": 0
+  },
+  {
    "label": "info-memo_cash-mgmt-report-q2-june-30-2026-final.pdf",
    "url": "https://www.oaklandca.gov/files/assets/city/v/1/finance/documents/financial-reporting/cash-management-reports/info-memo_cash-mgmt-report-q2-june-30-2026-final.pdf",
    "figures": {},
@@ -68,14 +74,8 @@
    "url": "https://www.oaklandca.gov/files/assets/city/v/1/finance/documents/financial-reporting/cash-management-reports/cm-report-3.31.25-attachment-a.pdf",
    "figures": {},
    "parsed_lines": 0
-  },
-  {
-   "label": "cm-report-12.31.24.pdf",
-   "url": "https://www.oaklandca.gov/files/assets/city/v/1/finance/documents/financial-reporting/cash-management-reports/cm-report-12.31.24.pdf",
-   "figures": {},
-   "parsed_lines": 0
   }
  ],
  "failures": [],
- "generated_at": "2026-12-04T21:58:58Z"
+ "generated_at": "2026-12-05T21:52:49Z"
 }
