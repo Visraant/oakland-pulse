@@ -2194,7 +2194,13 @@
    "vacancy_pct": 28.5,
    "source_url": "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/oakland-marketbeats",
    "retrieved": "2026-12-24"
+  },
+  {
+   "segment": "office",
+   "vacancy_pct": 28.5,
+   "source_url": "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/oakland-marketbeats",
+   "retrieved": "2026-12-25"
   }
  ],
- "generated_at": "2026-12-24T19:55:18Z"
+ "generated_at": "2026-12-25T19:42:19Z"
 }
