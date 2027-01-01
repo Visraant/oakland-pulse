@@ -49,6 +49,7 @@
   }
  ],
  "failures": [
+  "2027-Q1: page found but vacancy figure not located",
   "2026-Q4: page found but vacancy figure not located",
   "2025-Q4: page found but vacancy figure not located",
   "2025-Q3: page found but vacancy figure not located",
@@ -57,5 +58,5 @@
   "2024-Q3: page found but vacancy figure not located",
   "2024-Q2: page found but vacancy figure not located"
  ],
- "generated_at": "2026-12-31T20:52:07Z"
+ "generated_at": "2027-01-01T21:15:19Z"
 }
